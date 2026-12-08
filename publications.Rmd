@@ -38,29 +38,40 @@ Feel free to email me to obtain a copy of any of the papers below.
 
 ## Submitted
 
+#  
 <div class = "class-name"> 
-**[142]** [Xia Y]{.underline}, Doyle CM, Dvorakova M, Gormezano A, Grace D, Hart T, Tan DHS, Moore DM, Zhang T, Irvine MA, Mishra S, Cox J, **Maheu-Giroux M** (2026). Turnover in sexual activity levels among a cohort of Canadian gay, bisexual, and other men who have sex with men (2017-2024).
+**[145]** Ginivan M, Chipendo G, Guerra K, [Kutsyh A]{.underline}, **Maheu-Giroux M**, Korenromp E, Kallarakal A, Nettleton P, Mahy M, Nichols BE, Imai-Eaton J, Vojnov L (2026). Significant ethical and financial implications of implementing 4th generation rapid testing for routine HIV diagnosis in high incidence settings. 
+</div> 
+  
+#  
+<div class = "class-name"> 
+**[144]** [Danioko A]{.underline}, **Maheu-Giroux M**, Price O, Young J, El-Sheikh M, Larney S, Hull M, Cooper C, Zhabokristy A, Cox J, Martel-Laferrière V, Vachon ML, Carrie M, Klein M, Kronfli N (2026). Gender differences in direct-acting antiviral treatment initiation and cure among people with HIV/hepatitis C coinfection before, during, and after the COVID-19 pandemic in Canada. 
+</div> 
+  
+#  
+<div class = "class-name"> 
+**[143]** Kleiner BB, Clar M, Artenie AA, Stone J, Bruneau J, Vickerman P, Chang J, Knight R, Jauffret-Roustide M, **Maheu-Giroux M**, Kronfli N, Sypsa V, Akiyama M, McFall A, Larney S (2026). Gender-related barriers and facilitators to HIV and HCV prevention, testing, and treatment for people who inject drugs: protocol for a qualitative evidence synthesis. 
 </div> 
 
 #  
 <div class = "class-name"> 
-**[141]** Lessard D, Hedrich T, Kumar S, Chamberland A, Durand M, Peiris H, Beaudry S, Tremblay C, Sheehan N, Kronfli N, **Maheu-Giroux M**,  Thibeault I, Gagné-Thibaudeau E, Dumont-Blais A, Martel-Laferrière V, Fortin M, Diaz llamas R, Couturier AA, Briand MF, Baron-Brunelle D, Yaphe S, Vachon ML, Martin C, Lebouché B(2026). Preliminary action plan to expand HIV pre-exposure prophylaxis (PrEP) access in priority populations: a CTN+ Québec symposium. 
+**[142]** Lessard D, Hedrich T, Kumar S, Chamberland A, Durand M, Peiris H, Beaudry S, Tremblay C, Sheehan N, Kronfli N, **Maheu-Giroux M**,  Thibeault I, Gagné-Thibaudeau E, Dumont-Blais A, Martel-Laferrière V, Fortin M, Diaz llamas R, Couturier AA, Briand MF, Baron-Brunelle D, Yaphe S, Vachon ML, Martin C, Lebouché B(2026). Preliminary action plan to expand HIV pre-exposure prophylaxis (PrEP) access in priority populations: a CTN+ Québec symposium. 
 </div> 
 
   
 #
 <div class = "class-name"> 
-**[140]** [Kutsyh A]{.underline}, Imai-Eaton JW, Diagbaté A, [Kuchukhidze S]{.underline}, Mbofana F, Alioum A, Maheu-Giroux M (2026). HIV testing declines in Africa and its impacts on knowledge of HIV status and time-to-diagnosis: a modeling study of population-based surveys and HIV testing program data (2015-2023).
+**[141]** [Kutsyh A]{.underline}, Imai-Eaton JW, Diagbaté A, [Kuchukhidze S]{.underline}, Mbofana F, Alioum A, Maheu-Giroux M (2026). HIV testing declines in Africa and its impacts on knowledge of HIV status and time-to-diagnosis: a modeling study of population-based surveys and HIV testing program data (2015-2023).
 </div> 
   
 #  
 <div class = "class-name"> 
-**[139]** Mburu C, Nikiforuk A, Marquez C, Jassem A, Prystajecky N, Xavier C Twohig K, Ryan V, Bobrow K, Giblert M, **Maheu-Giroux M**, Knox NC, Mishra S, Sbihi H, and Irvine MA (2026). Bridging wastewater and case surveillance reveals the hidden burden of the 2022 mpox outbreak.
+**[140]** Mburu C, Nikiforuk A, Marquez C, Jassem A, Prystajecky N, Xavier C, Twohig K, Ryan V, Bobrow K, Giblert M, **Maheu-Giroux M**, Knox NC, Mishra S, Sbihi H, and Irvine MA (2026). Bridging wastewater and case surveillance reveals the hidden burden of the 2022 mpox outbreak.
 </div> 
   
 #
 <div class = "class-name"> 
-**[138]** [Stannah J]{.underline}+, [Flores Anato LJ]{.underline}+ (+equal contributions), Dvorakova M, Vo TD, Moore D, Lachowsky NJ, Hart TA, Skakoon-Sparling S, Tan DHS, Grace D, Zhang T, Juwono S, Gormezano AM, Cox J, and **Maheu-Giroux M** (2026). Does intimate partner violence increase bacterial sexually transmitted infections among gay, bisexual, and other men who have sex with men? Longitudinal analysis of the Engage Cohort (2017-2024) in Montréal, Toronto, and Vancouver (Canada). Pre-print [here](https://dx.doi.org/10.2139/ssrn.5516545).
+**[139]** [Stannah J]{.underline}+, [Flores Anato LJ]{.underline}+ (+equal contributions), Dvorakova M, Vo TD, Moore D, Lachowsky NJ, Hart TA, Skakoon-Sparling S, Tan DHS, Grace D, Zhang T, Juwono S, Gormezano AM, Cox J, and **Maheu-Giroux M** (2026). Does intimate partner violence increase bacterial sexually transmitted infections among gay, bisexual, and other men who have sex with men? Longitudinal analysis of the Engage Cohort (2017-2024) in Montréal, Toronto, and Vancouver (Canada). Pre-print [here](https://dx.doi.org/10.2139/ssrn.5516545).
 </div> 
 
   
@@ -70,6 +81,10 @@ Feel free to email me to obtain a copy of any of the papers below.
 #
 # 
 
+#  
+<a class = "one" href = "https://doi.org/10.1016/j.epidem.2026.100959" target = "_blank">
+**[138]** [Xia Y]{.underline}, [Doyle CM]{.underline}, Dvorakova M, Gormezano A, Grace D, Hart T, Tan DHS, Moore DM, Zhang T, Irvine MA, Mishra S, Cox J, **Maheu-Giroux M** (2026). Turnover in sexual activity levels among a cohort of Canadian gay, bisexual, and other men who have sex with men (2017-2024). *Epidemics*. (Accepted)
+</a> 
 
 #   
 <a class = "one" href = "https://doi.org/10.1016/j.jvacx.2026.100921" target = "_blank">
