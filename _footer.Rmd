@@ -1,15 +1,10 @@
 <!--
-  Site footer source. Edit the values in the chunk below, then run:
-
-    knitr::knit("_footer.Rmd", output = tempfile())
-
-  This writes footer.html directly. Do not use rmarkdown::render() here,
-  because it wraps the output in a full page with the navbar.
-  The file name starts with an underscore so that rmarkdown::render_site()
-  skips it.
+  Site footer. Edit the values in the chunk below. Each page includes this
+  file at the bottom, so every page can be knitted on its own, and the
+  footer updates the next time a page is knitted.
 -->
 
-```{r site-footer, include = FALSE}
+```{r site-footer, echo = FALSE, results = "asis"}
 footer_year <- format(Sys.Date(), "%Y")   # or a fixed year, e.g. "2026"
 footer_name <- "Mathieu Maheu-Giroux"
 footer_dept <- "Department of Epidemiology and Biostatistics, McGill University"
@@ -26,12 +21,11 @@ links_html <- paste0(
   collapse = ""
 )
 
-footer_html <- paste0(
+# One line with no leading spaces, so pandoc reads it as HTML, not code.
+cat(paste0(
   '<footer class="site-footer"><div class="footer-inner">',
   '<span>&copy; ', footer_year, ' ', footer_name, '. ', footer_dept, '.</span>',
   '<span>', links_html, '</span>',
   '</div></footer>'
-)
-
-writeLines(footer_html, "footer.html")
+), "\n")
 ```

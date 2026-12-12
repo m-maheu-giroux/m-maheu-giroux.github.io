@@ -144,3 +144,6 @@ BSc'03 Biology (Université de Montréal)
 
 </div>
 </div>
+
+```{r footer-include, child = "_footer.Rmd"}
+```

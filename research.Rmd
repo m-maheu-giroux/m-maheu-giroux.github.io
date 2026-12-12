@@ -37,3 +37,5 @@ By comprehensively assessing the effects - intended and unintended - of a health
 * Impact of scaling-up HIV self-testing on HIV transmission in West Africa.
 * Impact of rapid diagnostic tests to reduce syphilis transmission in Arctic communities.
 
+```{r footer-include, child = "_footer.Rmd"}
+```

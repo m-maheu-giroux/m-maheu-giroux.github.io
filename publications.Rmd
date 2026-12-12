@@ -707,3 +707,6 @@ Pauchard A and **Maheu-Giroux M** (2007). Case study 11.1 - Acacia dealbata inva
 <div class = "class-name">
 **Maheu-Giroux M**, Boivin P, Brisson J, de Blois S, and Bouchard A (2003). Évaluation de la résistance de différents mélanges d'espèces végétales à l'envahissement d'espèces arborescentes > Protocole expérimental. Institut de Recherche en Biologie Végétale - Université de Montréal. 25 pages.
 </div>
+
+```{r footer-include, child = "_footer.Rmd"}
+```

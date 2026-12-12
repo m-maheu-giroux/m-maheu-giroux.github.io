@@ -20,5 +20,3 @@ output:
     lib_dir: site_libs
     self_contained: no
     css: style.css
-    includes:
-      after_body: footer.html

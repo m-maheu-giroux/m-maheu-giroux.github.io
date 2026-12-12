@@ -4,8 +4,6 @@ output:
     lib_dir: site_libs
     self_contained: no
     css: style.css
-    includes:
-      after_body: footer.html
 ---
 
 <head>
@@ -429,5 +427,9 @@ PhD (Imperial College London). Thesis: *Neglected risk factors in HIV transmissi
   
 ### Isabel Tavitian-Exley (PhD'16)
 PhD (Imperial College London). Thesis: *The relevance of polydrug use on HIV and associated injecting and sexual risk behaviours among people who inject drugs*. Primary supervisor: [Marie Claude Boily](http://www.imperial.ac.uk/people/mc.boily)
+
+
+```{r footer-include, child = "_footer.Rmd"}
+```
 
 </body>

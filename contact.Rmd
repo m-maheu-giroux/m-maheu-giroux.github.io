@@ -4,8 +4,6 @@ output:
     lib_dir: site_libs
     self_contained: no
     css: style.css
-    includes:
-      after_body: footer.html
 ---
 
 
@@ -33,3 +31,6 @@ CANADA
 Phone: (+1) 514-398-5110  
 <i class="glyphicon glyphicon-send"></i> [Email](mailto:mathieu.maheu-giroux@mcgill.ca): mathieu.maheu-giroux (at) mcgill.ca
 </div>
+
+```{r footer-include, child = "_footer.Rmd"}
+```
