@@ -16,110 +16,21 @@ library(emo) # https://github.com/hadley/emo
 </script>
 
 
-<style type="text/css">
-body{ /* Normal  */
-  font-size: 14px;
-   min-width: 500px;        /* Suppose you want minimum width of 1000px */
-   width: auto !important;  /* Firefox will set width as auto */
-   width: 500px;            /* As IE6 ignores !important it will set width as 1100px; */
-  }
-h1 { /* Header 1 */
-  font-size: 26px;
-  color: DarkSlateGrey;
-}
-h2 { /* Header 2 */
-    font-size: 22px;
-  color: SlateGrey;
-}
-h3 { /* Header 3 */
-  font-size: 18px;
-  color: LightSlateGrey;
-}
-code.r{ /* Code block */
-    font-size: 12px;
-}
-pre { /* Code block - determines code spacing between lines */
-    font-size: 14px;
-}
-</style>
-
-
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-* {
-    box-sizing: border-box;
-}
-/* Create two equal columns that floats next to each other */
-.column {
-    float: left;
-    width: 80%;
-    padding: 10px;
-}
-.left {
-  width: 50%;
-}
-.right {
-  width: 50%;
-}
-/* Clear floats after the columns */
-.row:after {
-    content: "";
-    display: table;
-    clear: both;
-}
-/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 700px) {
-    .column {
-        width: 100%;
-    }
-}
-</style>
+
 </head>
 
-<style>
-.box {
-     text-align: left;
-     font-family: arial;
-     font-size: 14px;
-     padding: 10px 5px;
-     border-radius: 5px;
-     background-color: whitesmoke;
- }
- </style>
- 
-<style>
-.class-name {
-     text-align: left;
-     font-family: arial;
-     font-size: 14px;
-     padding: 10px 5px;
-     border-radius: 5px;
-     background-color: whitesmoke;
- }
- </style>
- 
-<style>
-a.one {
-    text-align: left;
-    font-family: arial;
-    font-size: 14px;
-    color: black;
-    padding: 10px 5px;
-    border-radius: 5px;
-    text-decoration: none;
-    display: inline-block;
-    background-color: whitesmoke;
-</style>
 
+ 
+
+ 
 
 
 <div class="row">
 <div class="column left">
 <img src="Head Edited.jpg" align="left" width = "255" height = "250">
 </div>
-
-
 
 
 <div class="column right">

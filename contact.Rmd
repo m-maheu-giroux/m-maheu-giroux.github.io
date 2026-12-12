@@ -1,18 +1,13 @@
 ---
 output:
-  html_document: default
+  html_document:
+    lib_dir: site_libs
+    self_contained: no
+    css: style.css
+    includes:
+      after_body: footer.html
 ---
 
-<style>
-.colleft {
-float: left;
-width: 350px;
-text-align: center;
-}
-.colright {
- overflow: hidden;
-}
-</style>
 
 <div class="colleft">
   <img src="McGill.png" style="position:absolute; top:100px; left:50px; width:250px" />
@@ -28,7 +23,7 @@ text-align: center;
 My office is located at the School of Population and Global Health, 12th floor (Room 1268).  
 
 #  
-###Dept of Epidemiology, Biostatistics & Occupational Health  
+### Dept of Epidemiology, Biostatistics & Occupational Health  
 
 2001 Avenue McGill College 
 Montréal, Québec  

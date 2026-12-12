@@ -1,0 +1,37 @@
+<!--
+  Site footer source. Edit the values in the chunk below, then run:
+
+    knitr::knit("_footer.Rmd", output = tempfile())
+
+  This writes footer.html directly. Do not use rmarkdown::render() here,
+  because it wraps the output in a full page with the navbar.
+  The file name starts with an underscore so that rmarkdown::render_site()
+  skips it.
+-->
+
+```{r site-footer, include = FALSE}
+footer_year <- format(Sys.Date(), "%Y")   # or a fixed year, e.g. "2026"
+footer_name <- "Mathieu Maheu-Giroux"
+footer_dept <- "Department of Epidemiology and Biostatistics, McGill University"
+
+# Add, remove or reorder links here. Names become the link text.
+footer_links <- list(
+  GitHub   = "https://github.com/m-maheu-giroux",
+  Scholar  = "https://scholar.google.com/citations?user=mQzi2qsAAAAJ&hl=en",
+  ORCID    = "http://orcid.org/0000-0002-8363-4388"
+)
+
+links_html <- paste0(
+  '<a href="', unlist(footer_links), '">', names(footer_links), '</a>',
+  collapse = ""
+)
+
+footer_html <- paste0(
+  '<footer class="site-footer"><div class="footer-inner">',
+  '<span>&copy; ', footer_year, ' ', footer_name, '. ', footer_dept, '.</span>',
+  '<span>', links_html, '</span>',
+  '</div></footer>'
+)
+
+writeLines(footer_html, "footer.html")
+```

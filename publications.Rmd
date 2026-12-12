@@ -1,29 +1,5 @@
-<style>
-.class-name {
-     text-align: left;
-     font-family: arial;
-     padding: 10px 5px;
-     border-radius: 5px;
-     background-color: whitesmoke;
- }
- </style>
+
  
-<style>
-a.one:link, a.one:visited {
-    text-align: left;
-    font-family: arial;
-    font-size: 14px;
-    color: black;
-    padding: 10px 5px;
-    border-radius: 5px;
-    text-decoration: none;
-    display: inline-block;
-    background-color: whitesmoke;
-}
-a.one:hover, a.one:active {
-    background-color: AliceBlue;
-}
-</style>
 
 
 #

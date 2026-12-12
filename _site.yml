@@ -4,26 +4,21 @@ navbar:
   title: Mathieu MG
   left:
   - text: Home
-    icon: fa-home
     href: index.html
   - text: Research
-    icon: fa-calculator
     href: research.html
   - text: Publications
     href: publications.html
-    icon: fa-clipboard
   - text: People
-    icon: fa-cogs
     href: people.html
   - text: Contact
-    icon: fa-paperclip
     href: contact.html
   - text: Opportunities
-    icon: fa-comments
     href: opportunities.html
 output:
   html_document:
     lib_dir: site_libs
     self_contained: no
     css: style.css
-
+    includes:
+      after_body: footer.html
