@@ -37,7 +37,7 @@ Feel free to email me to obtain a copy of any of the papers below.
   
 #
 <div class = "class-name"> 
-**[141]** [Kutsyh A]{.underline}, Imai-Eaton JW, Diagbaté A, [Kuchukhidze S]{.underline}, Mbofana F, Alioum A, Maheu-Giroux M (2026). HIV testing declines in Africa and its impacts on knowledge of HIV status and time-to-diagnosis: a modeling study of population-based surveys and HIV testing program data (2015-2023).
+**[141]** [Kutsyh A]{.underline}, Imai-Eaton JW, Diagbaté A, [Kuchukhidze S]{.underline}, Mbofana F, Alioum A, **Maheu-Giroux M** (2026). HIV testing declines in Africa and its impacts on knowledge of HIV status and time-to-diagnosis: a modeling study of population-based surveys and HIV testing program data (2015-2023).
 </div> 
   
 #  
@@ -59,7 +59,7 @@ Feel free to email me to obtain a copy of any of the papers below.
 
 #  
 <a class = "one" href = "https://doi.org/10.1016/j.epidem.2026.100959" target = "_blank">
-**[138]** [Xia Y]{.underline}, [Doyle CM]{.underline}, Dvorakova M, Gormezano A, Grace D, Hart T, Tan DHS, Moore DM, Zhang T, Irvine MA, Mishra S, Cox J, **Maheu-Giroux M** (2026). Turnover in sexual activity levels among a cohort of Canadian gay, bisexual, and other men who have sex with men (2017-2024). *Epidemics*. (Accepted)
+**[138]** [Xia Y]{.underline}, [Doyle CM]{.underline}, Dvorakova M, Gormezano A, Grace D, Hart T, Tan DHS, Moore DM, Zhang T, Irvine MA, Mishra S, Cox J, **Maheu-Giroux M** (2026). Turnover in sexual activity levels among a cohort of Canadian gay, bisexual, and other men who have sex with men (2017-2024). *Epidemics* 57:100959.
 </a> 
 
 #   
